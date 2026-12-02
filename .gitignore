@@ -23,7 +23,6 @@ settings.json
 *.log
 
 # 打包产物
-*.exe
 *.spec
 
 # 临时文件
